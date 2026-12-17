@@ -1,0 +1,7 @@
+results/
+paper_outputs/
+.Rhistory
+.RData
+*.o
+*.so
+*.dll

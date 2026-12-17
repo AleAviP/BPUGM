@@ -6,8 +6,8 @@ arXiv:2603.28423
 For a step-by-step illustration of BPUGM, including
 simulation design, model estimation, graph recovery
 and comparison with competing methods, see our
-[Getting started with BPUGM vignette](revision/BPUGM_example.md).
+[Getting started with BPUGM vignette](BPUGM_example.md).
 
 The corresponding
-[R script](revision/BPUGM_example.R)
+[R script](BPUGM_example.R)
 is also available.

@@ -20,7 +20,6 @@ is also available.
 Start R in the repository root. No compiler or model fitting is needed for this step.
 
 ```r
-setwd("revision")
 install.packages(c("ggplot2", "xtable")) # once
 source("report.R")
 paper <- make_report()

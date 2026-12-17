@@ -28,7 +28,7 @@ paper$directory
 paper$tables$scenario_1_performance
 ```
 
-The function checks the 18,000 pooled rows in [pooled_metrics.csv](revision/data/pooled_metrics.csv) and compares 1,260 means and Monte Carlo standard errors with the rounded entries in [table_check.csv](revision/data/table_check.csv). It writes six violin plots (balanced accuracy and ROC AUC, PDF and PNG), four tables (CSV and LaTeX), unrounded summaries and xtable objects under paper_outputs/. The LaTeX tables use graphicx, booktabs and xcolor with the table option.
+The function checks the 18,000 pooled rows in [pooled_metrics.csv](data/pooled_metrics.csv) and compares 1,260 means and Monte Carlo standard errors with the rounded entries in [table_check.csv](data/table_check.csv). It writes six violin plots (balanced accuracy and ROC AUC, PDF and PNG), four tables (CSV and LaTeX), unrounded summaries and xtable objects under paper_outputs/. The LaTeX tables use graphicx, booktabs and xcolor with the table option.
 
 Each row represents one method and replicate, pooling four profiles before computing the metrics. AP is average precision with tied scores grouped. Times are elapsed seconds including tuning and fitting. MCSE is the sample standard deviation over 100 replicates divided by 10. The Version column identifies retained designs (Original) and replacement designs (Option B), not two versions of the estimator.
 
@@ -58,7 +58,7 @@ refit <- make_report(refit = TRUE)
 
 Rerunning a setting reuses recorded fits under the same configuration. Inspect results/SETTING/fit_status.csv for failures; these are retained and not silently retried. The refit report requires all 18,000 fits to be accepted. Timing depends on hardware and concurrent workloads. Numeric results may depend on R, package versions and linear algebra libraries.
 
-[settings.csv](revision/settings.csv) gives graph seeds, density parameters and the design checks. Equal digits in Target indicate identical precision edge sets. Edges is the total across profiles. For s1_p50_d0p001 the generator permutes coordinates in two profiles as described in Supplementary Section C.3. Data seeds are the replicate numbers 1–100. Method seeds are 100000 + 100 times the replicate number + offsets 1, 2, 3, 4 and 6 in the method order above. Each profile has 50 observations.
+[settings.csv](settings.csv) gives graph seeds, density parameters and the design checks. Equal digits in Target indicate identical precision edge sets. Edges is the total across profiles. For s1_p50_d0p001 the generator permutes coordinates in two profiles as described in Supplementary Section C.3. Data seeds are the replicate numbers 1–100. Method seeds are 100000 + 100 times the replicate number + offsets 1, 2, 3, 4 and 6 in the method order above. Each profile has 50 observations.
 
 ## Supplementary Section B.3 — scalability
 

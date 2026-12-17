@@ -1,0 +1,9 @@
+File,MD5
+original/BIC_Bpugm.R,a74111e90c99c61807728a6712839901
+original_tuning.R,935106cc978e702b88dc5a4e55566164
+repaired/Bpugm-fun.cpp,4646f0f48adb940dc765d139878aed88
+repaired/fit_checks.h,72d7913b0713857bd05c7f90dec4c390
+repaired/reference_tests.R,0d6babd6222a21b38c27aa56fe571b80
+repaired/repair_math.h,d6054facdd4f7f54b50cb7a2a3ce1974
+repaired/simulation_utils.R,12766c923ab466609cc760d74c88b92b
+test_original_tuning.R,c8fac61240c72b53d673d7efe2ad89fe

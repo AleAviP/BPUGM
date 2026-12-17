@@ -158,7 +158,7 @@ for (g in seq_along(graphs)) {
 }
 ```
 
-![](BPUGM_example_files/figure-gfm/unnamed-chunk-7-1.png)<!-- -->
+![](figure-gfm/unnamed-chunk-7-1.png)<!-- -->
 
 ``` r
 par(old_par)
